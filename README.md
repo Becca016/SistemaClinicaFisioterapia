@@ -50,4 +50,5 @@ La implementación, revisión y validación de los cambios se realizaron de mane
 
 ## Autora
 Rebeca Lezcano
+
 Proyecto desarrollado como parte de mi portafolio personal para demostrar conocimientos y habilidades en desarrollo de aplicaciones con C# y SQL Server.
