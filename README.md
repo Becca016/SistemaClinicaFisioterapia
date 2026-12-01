@@ -49,5 +49,5 @@ Durante el desarrollo se utilizaron herramientas de inteligencia artificial con 
 La implementación, revisión y validación de los cambios se realizaron de manera incremental.
 
 ## Autora
-
+Rebeca Lezcano
 Proyecto desarrollado como parte de mi portafolio personal para demostrar conocimientos y habilidades en desarrollo de aplicaciones con C# y SQL Server.
