@@ -1,0 +1,42 @@
+﻿# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compilaciones
+**/bin/
+**/obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+
+# NuGet
+**/packages/
+
+# Pruebas y registros
+TestResults/
+*.log
+*.tmp
+
+# Bases de datos locales y respaldos
+*.mdf
+*.ldf
+*.ndf
+*.bak
+
+# Información sensible
+.env
+.env.*
+config.ini
+*.pfx
+*.publishsettings
+secrets.json
+
+# Archivos temporales del sistema
+Thumbs.db
+Desktop.ini
+
+# Archivos de usuario de Visual Studio
+*.userprefs
